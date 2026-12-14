@@ -71,7 +71,7 @@ down to **microcontrollers** like the ESP32.
 |---|---|---|
 | [**QuicIntercom**](https://github.com/ezeddin94/QuicIntercom) | Push-to-talk voice and group chat over QUIC: one encrypted connection, separate streams for audio and chat | C#, .NET 10, QUIC, TLS 1.3, NAudio |
 | [**SipCallLogger**](https://github.com/ezeddin94/SipCallLogger) | Captures SIP/VoIP signalling on the network, tracks every call, shows SDP details, stores history in SQLite | C#, .NET 10, SIP/SDP, SharpPcap, SQLite |
-| [**SipPhone**](https://github.com/ezeddin94/SipPhone) | Windows softphone: make and receive VoIP calls over SIP | C#, Windows Forms, SIP |
+| [**SipPhone**](https://github.com/ezeddin94/SipPhone) | SIP diagnostic tool: registration and OPTIONS tests, SIP trace with call-flow diagram, test calls with live RTP statistics, plain-language analysis and reports | C#, .NET 10, Windows Forms, SIPSorcery, SIP/RTP |
 | [**EmpathyQuiz**](https://github.com/ezeddin94/EmpathyQuiz) | Interactive quiz that tests how well you sense other people's emotions | C# |
 
 <!-- Add new projects here, e.g. an ESP32 sensor, an SNMP monitor, an Android app or an Ollama chatbot -->
